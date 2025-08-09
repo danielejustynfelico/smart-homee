@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact - Smart Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <button class="menu-btn" aria-label="Toggle menu">
+      <i data-lucide="menu" class="icon-md icon-menu"></i>
+      <i data-lucide="x" class="icon-md icon-x hidden"></i>
+    </button>
+
+    <aside class="sidebar">
+      <div class="brand">
+        <i data-lucide="home" class="icon-md icon-white"></i>
+        <span>Smart Home</span>
+      </div>
+
+      <nav class="sidebar-links">
+        <a class="sidebar-link" href="index.html">
+          <i data-lucide="home" class="icon-sm"></i>
+          <span>Home</span>
+        </a>
+        <a class="sidebar-link" href="temperature.html">
+          <i data-lucide="thermometer" class="icon-sm"></i>
+          <span>Temperature</span>
+        </a>
+        <a class="sidebar-link" href="about.html">
+          <i data-lucide="info" class="icon-sm"></i>
+          <span>About</span>
+        </a>
+        <a class="sidebar-link" href="contact.html">
+          <i data-lucide="phone" class="icon-sm"></i>
+          <span>Contact</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="page">
+        <div class="container">
+          <div class="text-center mb-12">
+            <h1 class="h1">Contact Us</h1>
+            <p class="lead">Get in touch with our Smart Home team</p>
+          </div>
+
+          <div class="grid grid-2">
+            <div class="panel">
+              <h2 class="h2">Send us a Message</h2>
+              <form id="contact-form" class="space-y">
+                <div>
+                  <label class="label">Full Name</label>
+                  <input type="text" name="name" class="input" placeholder="Enter your full name" required />
+                </div>
+                <div>
+                  <label class="label">Email Address</label>
+                  <input type="email" name="email" class="input" placeholder="Enter your email address" required />
+                </div>
+                <div>
+                  <label class="label">Subject</label>
+                  <input type="text" name="subject" class="input" placeholder="What is this about?" required />
+                </div>
+                <div>
+                  <label class="label">Message</label>
+                  <textarea name="message" rows="4" class="textarea" placeholder="Tell us more about your inquiry..." required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">Send Message</button>
+              </form>
+            </div>
+
+            <div class="panel">
+              <h2 class="h2">Get in Touch</h2>
+              <div class="space-y">
+                <div class="row">
+                  <i data-lucide="phone" class="icon temp-blue"></i>
+                  <div>
+                    <h3 class="h3">Phone</h3>
+                    <p class="small">+62 812-3456-7890</p>
+                    <p class="small">+62 851-2345-6789</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <i data-lucide="info" class="icon temp-green"></i>
+                  <div>
+                    <h3 class="h3">Email</h3>
+                    <p class="small">support@smarthome.com</p>
+                    <p class="small">info@smarthome.com</p>
+                  </div>
+                </div>
+                <div class="row">
+                  <i data-lucide="home" class="icon temp-blue"></i>
+                  <div>
+                    <h3 class="h3">Address</h3>
+                    <p class="small">Jl. Smart Home No. 123<br/>Bekasi, West Java 17530<br/>Indonesia</p>
+                  </div>
+                </div>
+                <div>
+                  <h3 class="h3">Business Hours</h3>
+                  <p class="small">Monday - Friday: 8:00 AM - 6:00 PM</p>
+                  <p class="small">Saturday: 9:00 AM - 4:00 PM</p>
+                  <p class="small">Sunday: Closed</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html> 

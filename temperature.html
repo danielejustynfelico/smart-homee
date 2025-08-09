@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Temperature - Smart Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <button class="menu-btn" aria-label="Toggle menu">
+      <i data-lucide="menu" class="icon-md icon-menu"></i>
+      <i data-lucide="x" class="icon-md icon-x hidden"></i>
+    </button>
+
+    <aside class="sidebar">
+      <div class="brand">
+        <i data-lucide="home" class="icon-md icon-white"></i>
+        <span>Smart Home</span>
+      </div>
+
+      <nav class="sidebar-links">
+        <a class="sidebar-link" href="index.html">
+          <i data-lucide="home" class="icon-sm"></i>
+          <span>Home</span>
+        </a>
+        <a class="sidebar-link" href="temperature.html">
+          <i data-lucide="thermometer" class="icon-sm"></i>
+          <span>Temperature</span>
+        </a>
+        <a class="sidebar-link" href="about.html">
+          <i data-lucide="info" class="icon-sm"></i>
+          <span>About</span>
+        </a>
+        <a class="sidebar-link" href="contact.html">
+          <i data-lucide="phone" class="icon-sm"></i>
+          <span>Contact</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="page" id="temperature-page">
+        <div class="container">
+          <div class="text-center mb-8">
+            <h1 class="h1">Temperature Monitor</h1>
+            <p class="lead">Real-time temperature data from your smart home sensor</p>
+          </div>
+
+          <div class="panel">
+            <div class="row-between mb-8">
+              <h2 class="h2">Current Temperature</h2>
+              <button id="refresh-btn" class="btn">
+                <i data-lucide="wifi" class="icon"></i>
+                <span>Refresh</span>
+              </button>
+            </div>
+
+            <div id="temp-loading" class="center" style="padding: 24px; display: none;">
+              <div class="spinner"></div>
+              <p class="muted">Loading temperature data...</p>
+            </div>
+
+            <div id="temp-error" class="center" style="padding: 24px; display: none;">
+              <i data-lucide="wifi-off" class="icon-lg temp-red"></i>
+              <p class="small" style="color: #dc2626; font-weight: 600;">Failed to load temperature data</p>
+              <p class="small error-message"></p>
+            </div>
+
+            <div class="center" style="padding-bottom: 8px;">
+              <div class="mb-8">
+                <i id="temp-icon" data-lucide="thermometer" class="icon-xl temp-green"></i>
+                <div id="temp-value" class="h1 temp-green" style="margin-bottom: 4px;">--</div>
+                <div id="temp-status" class="h3 temp-green">-</div>
+              </div>
+
+              <div class="grid grid-2">
+                <div class="card">
+                  <h3 class="h3">Sensor Timestamp</h3>
+                  <p id="sensor-timestamp" class="small">-</p>
+                </div>
+                <div class="card">
+                  <h3 class="h3">Last Updated</h3>
+                  <p id="last-updated" class="small">Never</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html> 

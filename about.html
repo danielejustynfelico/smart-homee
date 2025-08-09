@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About - Smart Home</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="https://unpkg.com/lucide@latest" defer></script>
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <button class="menu-btn" aria-label="Toggle menu">
+      <i data-lucide="menu" class="icon-md icon-menu"></i>
+      <i data-lucide="x" class="icon-md icon-x hidden"></i>
+    </button>
+
+    <aside class="sidebar">
+      <div class="brand">
+        <i data-lucide="home" class="icon-md icon-white"></i>
+        <span>Smart Home</span>
+      </div>
+
+      <nav class="sidebar-links">
+        <a class="sidebar-link" href="index.html">
+          <i data-lucide="home" class="icon-sm"></i>
+          <span>Home</span>
+        </a>
+        <a class="sidebar-link" href="temperature.html">
+          <i data-lucide="thermometer" class="icon-sm"></i>
+          <span>Temperature</span>
+        </a>
+        <a class="sidebar-link" href="about.html">
+          <i data-lucide="info" class="icon-sm"></i>
+          <span>About</span>
+        </a>
+        <a class="sidebar-link" href="contact.html">
+          <i data-lucide="phone" class="icon-sm"></i>
+          <span>Contact</span>
+        </a>
+      </nav>
+    </aside>
+
+    <main class="main-content">
+      <div class="page">
+        <div class="container">
+          <div class="text-center mb-12">
+            <h1 class="h1">About Smart Home</h1>
+            <p class="lead">Connecting your home to the future</p>
+          </div>
+
+          <div class="panel mb-12">
+            <h2 class="h2">Our Mission</h2>
+            <p class="muted" style="margin-top: 8px;">
+              Smart Home adalah platform IoT yang dirancang untuk memberikan kontrol dan monitoring yang mudah
+              untuk rumah pintar Anda. Dengan teknologi sensor canggih dan interface yang user-friendly,
+              kami membantu Anda menciptakan lingkungan rumah yang lebih efisien dan nyaman.
+            </p>
+
+            <div class="grid grid-3" style="margin-top: 16px;">
+              <div class="kpi card">
+                <i data-lucide="thermometer" class="icon-md temp-red"></i>
+                <h3 class="h3">Real-time Monitoring</h3>
+                <p class="small">Monitor suhu dan kondisi rumah secara real-time</p>
+              </div>
+              <div class="kpi card">
+                <i data-lucide="wifi" class="icon-md temp-green"></i>
+                <h3 class="h3">IoT Integration</h3>
+                <p class="small">Integrasi mudah dengan berbagai perangkat IoT</p>
+              </div>
+              <div class="kpi card">
+                <i data-lucide="home" class="icon-md temp-blue"></i>
+                <h3 class="h3">Smart Control</h3>
+                <p class="small">Kontrol otomatis dan cerdas untuk rumah Anda</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="panel">
+            <h2 class="h2">Technology Stack</h2>
+            <div class="grid grid-2" style="margin-top: 8px;">
+              <div>
+                <h3 class="h3">Frontend</h3>
+                <div class="space-y">
+                  <p class="small">• HTML, CSS, JavaScript</p>
+                  <p class="small">• State Management (vanilla)</p>
+                  <p class="small">• Plain CSS</p>
+                  <p class="small">• Lucide Icons</p>
+                </div>
+              </div>
+              <div>
+                <h3 class="h3">Backend & IoT</h3>
+                <div class="space-y">
+                  <p class="small">• Python API Server</p>
+                  <p class="small">• REST API Integration</p>
+                  <p class="small">• Real-time Data Fetching</p>
+                  <p class="small">• IoT Sensor Integration</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+  </body>
+</html> 
